@@ -16,7 +16,7 @@ Given an array of daily stock prices, buy once and sell once on a later day to g
 | `original.c` | Starter brute-force solution, O(n²) time, O(n) extra space |
 | `optimized_time.c` | One-pass solution, O(n) time, O(1) extra space |
 | `optimized_space.c` | Same one-pass program (it already uses O(1) extra space, so no further reduction is possible) |
-| `report.pdf` | Written report with answers to Questions 1–5 and the AI-use disclosure |
+| `Yusuf Abdulkadir Idris CE101 Assignment` | Written report with answers to Questions 1–5 and the AI-use disclosure |
 | `screenshots/test_original.png` | Compile and run of `original.c` on the starter tests |
 | `screenshots/extra_tests.png` | Run with the two extra test arrays |
 
